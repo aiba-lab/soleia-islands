@@ -9,6 +9,7 @@
 - 操作：矢印キー / WASD で歩く、Space で話す、E で調べる、K で操作の一覧、Esc / O でひとやすみ（音量・セーブ）
 - パソコンのブラウザ向け（Chrome / Edge / Safari）。最初の読み込みに少し時間がかかります
 - セーブはブラウザの中に保存されます
+- 日本語と英語に対応（タイトル画面か Esc のメニューで切り替え） / Available in Japanese and English (switch on the title screen or in the Esc menu)
 - 開発中のテスト版です。5つの土地と天の灯台まで、最後まで遊べます
 
 作った人：AI馬（あいば） / X [@aiba_lab](https://x.com/aiba_lab)
