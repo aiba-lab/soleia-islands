@@ -92,7 +92,21 @@ body {
 		</style>
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
-
+<style>
+#pc-note{position:fixed;inset:0;box-sizing:border-box;padding:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:#1f3a4d;color:#fff8e7;font:16px/1.8 'Hiragino Sans','Noto Sans JP',sans-serif;text-align:center;overflow:auto}
+#pc-note h1{font-size:24px;margin:0}#pc-note p{margin:0;max-width:22em}#pc-note b{color:#ffd777}#pc-note a{color:#cfe6f2}
+</style>
+<script>
+(function(){
+var q=function(s){return window.matchMedia(s).matches};
+if(!q('(any-pointer: coarse)')||q('(any-pointer: fine)')||location.search.indexOf('play')>=0)return;
+window.stop();
+var ja=(navigator.language||'').indexOf('ja')===0;
+document.documentElement.innerHTML='<head><meta name=viewport content=width=device-width,initial-scale=1><title>ソレイア諸島 Soleia Islands</title>'+document.querySelector('style:last-of-type').outerHTML+'</head><body style=margin:0><div id=pc-note>'+(ja?
+'<h1>ソレイア諸島</h1><p><b>パソコンで遊んでね</b></p><p>このゲームはキーボードで動かします。スマホやタブレットでは操作できません。このページをパソコンのブラウザで開くと、すぐに無料で遊べます。</p><p>aiba-lab.github.io/soleia-islands</p><p><a href=?play=1>キーボードをつないでいるので開く（約70MB）</a></p>':
+'<h1>Soleia Islands</h1><p><b>Please play on a computer</b></p><p>This game needs a keyboard, so it cannot be played by touch. Open this page in a browser on your computer to play for free.</p><p>aiba-lab.github.io/soleia-islands</p><p><a href=?play=1>I have a keyboard connected - open anyway (about 70 MB)</a></p>')+'</div></body>';
+})();
+</script>
 	</head>
 	<body>
 		<canvas id="canvas">
@@ -111,7 +125,7 @@ body {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":27675424,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":27713456,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
